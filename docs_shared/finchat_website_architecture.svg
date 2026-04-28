@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2050" height="1500" viewBox="0 0 2050 1500">
+  <defs>
+    <style>
+      .title { font: 700 28px Arial, sans-serif; fill: #17324d; }
+      .subtitle { font: 600 16px Arial, sans-serif; fill: #4f6b86; }
+      .section { font: 700 20px Arial, sans-serif; fill: #17324d; }
+      .layer { font: 600 13px Arial, sans-serif; fill: #5c6f82; }
+      .boxTitle { font: 700 16px Arial, sans-serif; fill: #16324a; }
+      .boxText { font: 500 13px Arial, sans-serif; fill: #243746; }
+      .small { font: 500 12px Arial, sans-serif; fill: #334e68; }
+      .pill { font: 700 13px Arial, sans-serif; fill: #17324d; }
+      .container { fill: #f6f9fc; width: 1320px; stroke: #8ca3b8; stroke-width: 2; }
+      .headerBlue { fill: #cfe8ff; stroke: #6ea9df; stroke-width: 2; }
+      .headerGreen { fill: #dff4df; stroke: #73b573; stroke-width: 2; }
+      .headerOrange { fill: #ffe4cf; stroke: #d59a61; stroke-width: 2; }
+      .headerPurple { fill: #ece3ff; stroke: #9b85d6; stroke-width: 2; }
+      .boxBlue { fill: #dcefff; stroke: #6ea9df; stroke-width: 1.5; }
+      .boxGreen { fill: #dff4df; stroke: #73b573; stroke-width: 1.5; }
+      .boxYellow { fill: #fff3c9; stroke: #d4b24d; stroke-width: 1.5; }
+      .boxPink { fill: #f7dfe8; stroke: #cf8da7; stroke-width: 1.5; }
+      .boxPurple { fill: #ece3ff; stroke: #9b85d6; stroke-width: 1.5; }
+      .boxGray { fill: #edf2f7; stroke: #94a3b8; stroke-width: 1.5; }
+      .db { fill: #e8f0f7; stroke: #7890a8; stroke-width: 1.5; }
+      .arrow { stroke: #5b7ea6; stroke-width: 3; fill: none; marker-end: url(#arrowHead); }
+      .arrowGreen { stroke: #5a9b5a; stroke-width: 3; fill: none; marker-end: url(#arrowHeadGreen); }
+      .arrowOrange { stroke: #d08a43; stroke-width: 3; fill: none; marker-end: url(#arrowHeadOrange); }
+      .arrowPurple { stroke: #8f73c9; stroke-width: 3; fill: none; marker-end: url(#arrowHeadPurple); }
+      .arrowGray { stroke: #7a8794; stroke-width: 2.5; fill: none; marker-end: url(#arrowHeadGray); }
+    </style>
+    <marker id="arrowHead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#5b7ea6"/>
+    </marker>
+    <marker id="arrowHeadGreen" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#5a9b5a"/>
+    </marker>
+    <marker id="arrowHeadOrange" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#d08a43"/>
+    </marker>
+    <marker id="arrowHeadPurple" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#8f73c9"/>
+    </marker>
+    <marker id="arrowHeadGray" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0,0 8,3 0,6" fill="#7a8794"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="2050" height="1500" fill="#ffffff"/>
+  <text x="1025" y="45" text-anchor="middle" class="title">Finchat Website Technical Architecture</text>
+  <text x="1025" y="72" text-anchor="middle" class="subtitle">Frontend, API, Logic Engine, Analytics Engine, Formula Library, Data Layer, and External Services</text>
+
+  <!-- External services on top -->
+  <g>
+    <rect x="350" y="95" rx="20" ry="20" width="1320" height="150" class="container"/>
+    <rect x="350" y="95" rx="20" ry="20" width="1320" height="45" class="headerOrange"/>
+    <text x="1010" y="123" text-anchor="middle" class="section">External Services and Scheduled Data Pipeline</text>
+    <text x="1010" y="159" text-anchor="middle" class="layer">Authentication, market data, AI services, vector retrieval, benchmark feeds, and nightly sync</text>
+
+    <rect x="400" y="185" width="120" height="35" class="boxGray"/>
+    <text x="460" y="207" text-anchor="middle" class="pill">AWS Cognito</text>
+
+    <rect x="550" y="185" width="105" height="35" class="boxGray"/>
+    <text x="603" y="207" text-anchor="middle" class="pill">AMFI Feed</text>
+
+    <rect x="685" y="185" width="100" height="35" class="boxGray"/>
+    <text x="735" y="207" text-anchor="middle" class="pill">MFAPI</text>
+
+    <rect x="815" y="185" width="105" height="35" class="boxGray"/>
+    <text x="868" y="207" text-anchor="middle" class="pill">Groq LLM</text>
+
+    <rect x="950" y="185" width="110" height="35" class="boxGray"/>
+    <text x="1005" y="207" text-anchor="middle" class="pill">Pinecone</text>
+
+    <rect x="1090" y="185" width="125" height="35" class="boxGray"/>
+    <text x="1153" y="207" text-anchor="middle" class="pill">Hugging Face</text>
+
+    <rect x="1245" y="185" width="95" height="35" class="boxGray"/>
+    <text x="1292" y="207" text-anchor="middle" class="pill">Index Feed</text>
+
+    <rect x="1370" y="185" width="60" height="35" class="boxGray"/>
+    <text x="1400" y="207" text-anchor="middle" class="pill">Cron</text>
+  </g>
+
+  <!-- Users -->
+  <g>
+    <rect x="40" y="320" rx="20" ry="20" width="250" height="590" style="width: 250px;" class="container"/>
+    <rect x="40" y="320" rx="20" ry="20" width="250" height="45" class="headerOrange"/>
+    <text x="165" y="348" text-anchor="middle" class="section">Users / Clients</text>
+    <text x="165" y="383" text-anchor="middle" class="layer">Client Layer</text>
+
+    <rect x="85" y="420" width="160" height="80" class="boxPink"/>
+    <text x="165" y="453" text-anchor="middle" class="boxTitle">Web Browser</text>
+    <text x="165" y="474" text-anchor="middle" class="boxText">Assistant UI</text>
+
+    <rect x="85" y="535" width="160" height="80" class="boxPink"/>
+    <text x="165" y="568" text-anchor="middle" class="boxTitle">Analyst User</text>
+    <text x="165" y="589" text-anchor="middle" class="boxText">Compare / Screen</text>
+
+    <rect x="85" y="650" width="160" height="80" class="boxPink"/>
+    <text x="165" y="683" text-anchor="middle" class="boxTitle">Authenticated</text>
+    <text x="165" y="704" text-anchor="middle" class="boxText">Session + JWT</text>
+
+    <rect x="65" y="770" width="200" height="105" class="boxGray"/>
+    <text x="165" y="798" text-anchor="middle" class="boxTitle">Included Features</text>
+    <text x="165" y="820" text-anchor="middle" class="small">chat history</text>
+    <text x="165" y="838" text-anchor="middle" class="small">compare workflows</text>
+    <text x="165" y="856" text-anchor="middle" class="small">advanced screener</text>
+  </g>
+
+  <!-- Frontend -->
+  <g>
+    <rect x="340" y="280" rx="20" ry="20" width="370" height="950" style="width: 370px;" class="container"/>
+    <rect x="340" y="280" rx="20" ry="20" width="370" height="45" class="headerBlue"/>
+    <text x="525" y="308" text-anchor="middle" class="section">Web Frontend</text>
+    <text x="525" y="344" text-anchor="middle" class="layer">Next.js / React / Tailwind</text>
+
+    <rect x="380" y="380" width="130" height="95" class="boxBlue"/>
+    <text x="445" y="412" text-anchor="middle" class="boxTitle">Assistant UI</text>
+    <text x="445" y="432" text-anchor="middle" class="boxText">Chat</text>
+    <text x="445" y="450" text-anchor="middle" class="small">fund suggestions</text>
+
+    <rect x="525" y="380" width="130" height="95" class="boxBlue"/>
+    <text x="590" y="412" text-anchor="middle" class="boxTitle">Analytics UI</text>
+    <text x="590" y="432" text-anchor="middle" class="boxText">Compare / Screener</text>
+    <text x="590" y="450" text-anchor="middle" class="small">rolling / benchmark</text>
+
+    <rect x="380" y="510" width="130" height="95" class="boxBlue"/>
+    <text x="445" y="542" text-anchor="middle" class="boxTitle">Fund Details</text>
+    <text x="445" y="562" text-anchor="middle" class="boxText">Charts + metrics</text>
+
+    <rect x="525" y="510" width="130" height="95" class="boxBlue"/>
+    <text x="590" y="542" text-anchor="middle" class="boxTitle">Auth Pages</text>
+    <text x="590" y="562" text-anchor="middle" class="boxText">Login / Signup</text>
+
+    <rect x="410" y="660" width="210" height="90" class="boxYellow"/>
+    <text x="515" y="693" text-anchor="middle" class="boxTitle">API Client</text>
+    <text x="515" y="713" text-anchor="middle" class="boxText">frontend/lib/api.js</text>
+    <text x="515" y="731" text-anchor="middle" class="small">REST calls + JWT headers</text>
+
+    <rect x="410" y="810" width="210" height="120" class="boxGray"/>
+    <text x="515" y="843" text-anchor="middle" class="boxTitle">Frontend State</text>
+    <text x="515" y="865" text-anchor="middle" class="boxText">AuthContext</text>
+    <text x="515" y="884" text-anchor="middle" class="boxText">useChat / sessionStorage</text>
+    <text x="515" y="903" text-anchor="middle" class="boxText">UI context + routing</text>
+
+    <rect x="375" y="985" width="300" height="190" class="boxGray"/>
+    <text x="525" y="1015" text-anchor="middle" class="boxTitle">Extra Frontend Features</text>
+    <text x="525" y="1038" text-anchor="middle" class="boxText">chat history panel</text>
+    <text x="525" y="1058" text-anchor="middle" class="boxText">new chat, recommendation cards</text>
+    <text x="525" y="1078" text-anchor="middle" class="boxText">fund modals, details charts</text>
+    <text x="525" y="1098" text-anchor="middle" class="boxText">benchmark widgets, rolling controls</text>
+    <text x="525" y="1118" text-anchor="middle" class="boxText">screener UI, compare dashboard</text>
+    <text x="525" y="1138" text-anchor="middle" class="boxText">auth redirect flow</text>
+  </g>
+
+  <!-- API -->
+  <g>
+    <rect x="790" y="280" rx="20" ry="20" width="380" height="950" style="width: 380px;" class="container"/>
+    <rect x="790" y="280" rx="20" ry="20" width="380" height="45" class="headerGreen"/>
+    <text x="980" y="308" text-anchor="middle" class="section">API Platform</text>
+    <text x="980" y="344" text-anchor="middle" class="layer">AWS API Gateway + Lambda + FastAPI</text>
+
+    <rect x="850" y="380" width="260" height="80" class="boxGreen"/>
+    <text x="980" y="412" text-anchor="middle" class="boxTitle">API Gateway</text>
+    <text x="980" y="432" text-anchor="middle" class="boxText">HTTPS entry point + CORS</text>
+
+    <rect x="850" y="490" width="260" height="110" class="boxGreen"/>
+    <text x="980" y="522" text-anchor="middle" class="boxTitle">Lambda Runtime</text>
+    <text x="980" y="542" text-anchor="middle" class="boxText">Mangum adapter</text>
+    <text x="980" y="561" text-anchor="middle" class="boxText">FastAPI application</text>
+    <text x="980" y="580" text-anchor="middle" class="small">backend_aws/main.py</text>
+
+    <rect x="840" y="640" width="280" height="190" class="boxGray"/>
+    <text x="980" y="672" text-anchor="middle" class="boxTitle">API Endpoints</text>
+    <text x="980" y="694" text-anchor="middle" class="boxText">/api/v1/suggest</text>
+    <text x="980" y="713" text-anchor="middle" class="boxText">/api/v1/analytics/compare</text>
+    <text x="980" y="732" text-anchor="middle" class="boxText">/api/v1/analytics/screen</text>
+    <text x="980" y="751" text-anchor="middle" class="boxText">/api/v1/analytics/rolling-return</text>
+    <text x="980" y="770" text-anchor="middle" class="boxText">/api/v1/analytics/benchmark-</text>
+    <text x="980" y="789" text-anchor="middle" class="boxText">outperformance</text>
+    <text x="980" y="808" text-anchor="middle" class="boxText">/api/v1/chats, /api/v1/auth/*</text>
+
+    <rect x="840" y="875" width="280" height="125" class="boxYellow"/>
+    <text x="980" y="905" text-anchor="middle" class="boxTitle">Service Layer</text>
+    <text x="980" y="927" text-anchor="middle" class="boxText">AuthService</text>
+    <text x="980" y="946" text-anchor="middle" class="boxText">ChatService</text>
+    <text x="980" y="965" text-anchor="middle" class="boxText">AmfiService / AnalyticsService</text>
+    <text x="980" y="984" text-anchor="middle" class="boxText">/ RAGService</text>
+
+    <rect x="840" y="1035" width="280" height="145" class="boxGray"/>
+    <text x="980" y="1065" text-anchor="middle" class="boxTitle">Extra Platform Features</text>
+    <text x="980" y="1087" text-anchor="middle" class="boxText">JWT auth dependency</text>
+    <text x="980" y="1107" text-anchor="middle" class="boxText">request logging</text>
+    <text x="980" y="1127" text-anchor="middle" class="boxText">CORS middleware</text>
+    <text x="980" y="1147" text-anchor="middle" class="boxText">Lambda aliases / API compatibility</text>
+    <text x="980" y="1167" text-anchor="middle" class="boxText">scheduled AMFI sync entry point</text>
+  </g>
+
+  <!-- Logic -->
+  <g>
+    <rect x="1260" y="280" rx="20" ry="20" width="330" height="530" style="width: 330px;" class="container"/>
+    <rect x="1260" y="280" rx="20" ry="20" width="330" height="45" class="headerPurple"/>
+    <text x="1425" y="308" text-anchor="middle" class="section">Logic Engine</text>
+    <text x="1425" y="344" text-anchor="middle" class="layer">Orchestration Layer</text>
+
+    <rect x="1310" y="380" width="230" height="80" class="boxPurple"/>
+    <text x="1425" y="412" text-anchor="middle" class="boxTitle">MutualFundAgent</text>
+    <text x="1425" y="432" text-anchor="middle" class="boxText">chat orchestration</text>
+
+    <rect x="1310" y="480" width="230" height="60" class="boxPurple"/>
+    <text x="1425" y="508" text-anchor="middle" class="boxTitle">Intent Parsing</text>
+    <text x="1425" y="526" text-anchor="middle" class="small">LLM + keyword + regex fallback</text>
+
+    <rect x="1310" y="555" width="230" height="60" class="boxPurple"/>
+    <text x="1425" y="583" text-anchor="middle" class="boxTitle">Compliance Engine</text>
+    <text x="1425" y="601" text-anchor="middle" class="small">policy gating + advisory blocking</text>
+
+    <rect x="1310" y="635" width="230" height="70" class="boxPurple"/>
+    <text x="1425" y="663" text-anchor="middle" class="boxTitle">RAG + Chat Response Path</text>
+    <text x="1425" y="683" text-anchor="middle" class="small">knowledge retrieval</text>
+    <text x="1425" y="701" text-anchor="middle" class="small">disclaimer-aware reply</text>
+
+    <rect x="1310" y="720" width="230" height="60" class="boxPurple"/>
+    <text x="1425" y="748" text-anchor="middle" class="boxTitle">Response Assembly</text>
+    <text x="1425" y="766" text-anchor="middle" class="small">chat output + compliance text</text>
+  </g>
+
+  <!-- Analytics -->
+  <g>
+    <rect x="1260" y="850" rx="20" ry="20" width="330" height="380" style="width: 330px;" class="container"/>
+    <rect x="1260" y="850" rx="20" ry="20" width="330" height="45" class="headerGreen"/>
+    <text x="1425" y="878" text-anchor="middle" class="section">Analytics Engine</text>
+    <text x="1425" y="914" text-anchor="middle" class="layer">Deterministic Analytics Modules</text>
+
+    <rect x="1295" y="960" width="110" height="85" class="boxGreen"/>
+    <text x="1350" y="992" text-anchor="middle" class="boxTitle">Screening</text>
+    <text x="1350" y="1012" text-anchor="middle" class="small">rule parser</text>
+    <text x="1350" y="1030" text-anchor="middle" class="small">filter engine</text>
+
+    <rect x="1445" y="960" width="110" height="85" class="boxGreen"/>
+    <text x="1500" y="992" text-anchor="middle" class="boxTitle">Compare</text>
+    <text x="1500" y="1012" text-anchor="middle" class="small">comparison</text>
+    <text x="1500" y="1030" text-anchor="middle" class="small">service</text>
+
+    <rect x="1295" y="1080" width="110" height="85" class="boxGreen"/>
+    <text x="1350" y="1112" text-anchor="middle" class="boxTitle">Rolling</text>
+    <text x="1350" y="1132" text-anchor="middle" class="small">return engine</text>
+    <text x="1350" y="1150" text-anchor="middle" class="small">statistics</text>
+
+    <rect x="1445" y="1080" width="110" height="85" class="boxGreen"/>
+    <text x="1500" y="1112" text-anchor="middle" class="boxTitle">Benchmark</text>
+    <text x="1500" y="1132" text-anchor="middle" class="small">alpha / beta</text>
+    <text x="1500" y="1150" text-anchor="middle" class="small">outperformance</text>
+
+    <rect x="1285" y="920" width="270" height="30" class="boxGray"/>
+    <text x="1420" y="939" text-anchor="middle" class="small">peer comparison, risk metrics, benchmark mapping</text>
+  </g>
+
+  <!-- Formula -->
+  <g>
+    <rect x="1670" y="320" rx="20" ry="20" width="290" height="320" style="width: 290px;" class="container"/>
+    <rect x="1670" y="320" rx="20" ry="20" width="290" height="45" class="headerOrange"/>
+    <text x="1815" y="348" text-anchor="middle" class="section">Formula Library</text>
+    <text x="1815" y="384" text-anchor="middle" class="layer">utils/deterministic_formulas.py</text>
+
+    <rect x="1718" y="420" width="194" height="130" class="boxYellow"/>
+    <text x="1815" y="452" text-anchor="middle" class="boxTitle">DeterministicFormulas</text>
+    <text x="1815" y="474" text-anchor="middle" class="boxText">CAGR, Sharpe, Sortino</text>
+    <text x="1815" y="494" text-anchor="middle" class="boxText">Alpha, Beta, Drawdown</text>
+    <text x="1815" y="514" text-anchor="middle" class="boxText">Rolling return</text>
+    <text x="1815" y="534" text-anchor="middle" class="boxText">risk bands</text>
+
+    <rect x="1718" y="570" width="194" height="52" class="boxYellow"/>
+    <text x="1815" y="592" text-anchor="middle" class="boxText">baseline calculators</text>
+    <text x="1815" y="610" text-anchor="middle" class="boxText">category mapping</text>
+  </g>
+
+  <!-- Data -->
+  <g>
+    <rect x="1670" y="780" rx="20" ry="20" width="290" height="300" style="width: 290px;" class="container"/>
+    <rect x="1670" y="760" rx="20" ry="20" width="290" height="45" class="headerBlue"/>
+    <text x="1815" y="788" text-anchor="middle" class="section">Data Layer</text>
+    <text x="1815" y="824" text-anchor="middle" class="layer">Persistence & state</text>
+
+    <ellipse cx="1815" cy="895" rx="85" ry="32" class="db"/>
+    <rect x="1730" y="895" width="170" height="42" class="db"/>
+    <ellipse cx="1815" cy="937" rx="85" ry="32" class="db"/>
+    <text x="1815" y="911" text-anchor="middle" class="boxTitle">mfAmfiNav</text>
+    <text x="1815" y="929" text-anchor="middle" class="small">fund master + metrics</text>
+
+    <ellipse cx="1815" cy="995" rx="85" ry="32" class="db"/>
+    <rect x="1730" y="995" width="170" height="42" class="db"/>
+    <ellipse cx="1815" cy="1037" rx="85" ry="32" class="db"/>
+    <text x="1815" y="1011" text-anchor="middle" class="boxTitle">mfChatHistory</text>
+    <text x="1815" y="1029" text-anchor="middle" class="small">chat sessions</text>
+  </g>
+
+  <!-- Internal arrows -->
+  <path d="M290 590 L340 590" class="arrow"/>
+  <path d="M710 705 L790 705" class="arrow"/>
+  <path d="M1120 745 L1215 745 L1215 1040 L1260 1040" class="arrowGreen"/>
+  <path d="M1120 730 L1220 730 L1220 420 L1260 420" class="arrowPurple"/>
+  <path d="M1560 555 L1635 555 L1635 485 L1670 485" class="arrowOrange"/>
+  <path d="M1425 850 L1425 780" class="arrowPurple"/>
+  <path d="M1670 1000 L1635 1000 L1635 1000 L1570 1000" class="arrowGreen"/>
+  <path d="M1670 915 L1615 915 L1615 750 L1560 750" class="arrowGray"/>
+ <!-- Formula to data -->
+  <path d="M1815 640 L1815 700 L1815 700 L1815 760" class="arrowOrange"/>
+  <!-- External arrows from top -->
+  <path d="M460 220 L460 245 L760 245 L760 930 L840 930" class="arrowGray"/>
+<path d="M603 220 L603 240 L745 240 L750 1130 L840 1130" class="arrowGreen"/>
+  <path d="M735 220 L735 965 L770 965 L840 965" class="arrowGreen"/>
+  <path d="M868 220 L868 255 L1170 255 L1170 652 L1310 652" class="arrowPurple"/>
+  <path d="M1005 220 L1005 240 L1180 240 L1180 670 L1310 670" class="arrowPurple"/>
+  <path d="M1153 220 L1153 225 L1190 225 L1190 688 L1310 688" class="arrowPurple"/>
+<path d="M878 220 L878 265 L1280 265 L1280 510 L1310 510" class="arrowPurple"/>
+  <path d="M1292 220 L1292 245 L1605 245 L1605 1122 L1555 1122" class="arrowGray"/>
+  <path d="M1400 220 L1400 235 L1620 235 L1620 835 L1670 835" class="arrowGray"/>
+
+</svg>

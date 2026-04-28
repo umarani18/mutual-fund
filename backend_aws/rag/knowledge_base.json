@@ -1,0 +1,141 @@
+{
+    "general_knowledge": [
+        {
+            "topic": "Mutual Fund Basics",
+            "questions": [
+                "What is a mutual fund?",
+                "How do mutual funds work?",
+                "Definition of mutual fund"
+            ],
+            "content": "A mutual fund is an investment vehicle that pools money from many investors to purchase a diversified portfolio of stocks, bonds, or other securities. It is managed by professional fund managers who allocate the assets to produce capital gains or income for the investors."
+        },
+        {
+            "topic": "NAV (Net Asset Value)",
+            "questions": [
+                "What is NAV?",
+                "Explain Net Asset Value",
+                "How is NAV calculated?"
+            ],
+            "content": "NAV, or Net Asset Value, represents the per-share/unit price of a mutual fund on a specific date or time. It is calculated by dividing the total value of all the cash and securities in a fund's portfolio, minus any liabilities, by the number of outstanding shares."
+        },
+        {
+            "topic": "SIP vs. Lumpsum",
+            "questions": [
+                "What is SIP?",
+                "SIP vs Lumpsum",
+                "Systematic Investment Plan",
+                "How to invest in SIP?"
+            ],
+            "content": "A Systematic Investment Plan (SIP) allows you to invest a fixed amount regularly, usually monthly or quarterly, into a mutual fund scheme. SIP helps build investing discipline, supports rupee-cost averaging by buying more units when prices are lower and fewer when prices are higher, and can benefit from long-term compounding. A SIP is an investment method, not a separate fund category. In contrast, a Lumpsum investment is a one-time large deposit into a scheme."
+        },
+        {
+            "topic": "Equity Funds",
+            "questions": [
+                "What are equity funds?",
+                "Growth funds",
+                "Stock market funds"
+            ],
+            "content": "Equity funds primarily invest in stocks or shares of companies. They are designed for long-term capital appreciation but come with higher market risk. They are suitable for investors with a long-time horizon (5+ years) and higher risk tolerance."
+        },
+        {
+            "topic": "Debt Funds",
+            "questions": [
+                "What are debt funds?",
+                "Fixed income funds",
+                "Safe funds"
+            ],
+            "content": "Debt funds invest in fixed-income securities like government bonds, corporate debentures, and money market instruments. They are generally less volatile than equity funds and are suitable for conservative investors looking for steady income and capital preservation."
+        },
+        {
+            "topic": "ELSS (Equity Linked Saving Scheme)",
+            "questions": [
+                "What is ELSS?",
+                "Tax saving funds",
+                "Section 80C funds"
+            ],
+            "content": "ELSS is a type of equity mutual fund that offers tax benefits under Section 80C of the Income Tax Act in India. It has a mandatory lock-in period of 3 years, which is the shortest among all tax-saving options, and provides potential for high equity-linked returns."
+        },
+        {
+            "topic": "Hybrid/Balanced Funds",
+            "questions": [
+                "What are hybrid funds?",
+                "Balanced advantage funds",
+                "Mixed asset funds"
+            ],
+            "content": "Hybrid funds invest in a mix of both equity and debt. They aim to provide a balance between risk and return. Depending on the allocation, they can be 'Aggressive Hybrid' (more equity) or 'Conservative Hybrid' (more debt)."
+        },
+        {
+            "topic": "Expense Ratio",
+            "questions": [
+                "What is expense ratio?",
+                "Mutual fund charges",
+                "Cost of investing"
+            ],
+            "content": "The expense ratio is the annual fee that all mutual funds charge their shareholders. It covers the fund's management, administration, and advertising costs. A lower expense ratio is generally better as it means a higher portion of returns stays with the investor."
+        },
+        {
+            "topic": "Risk Categories",
+            "questions": [
+                "Risk levels in mutual funds",
+                "Low vs High risk",
+                "What is riskometer?"
+            ],
+            "content": "Mutual funds are categorized by risk: Low (Liquid/Overnight), Moderately Low, Moderate, Moderately High, High, and Very High (Sectoral/Small Cap). The 'Riskometer' provided by the AMC helps investors understand the potential volatility of the fund."
+        },
+        {
+            "topic": "Exit Load",
+            "questions": [
+                "What is exit load?",
+                "Redemption charges",
+                "Fee for withdrawing money"
+            ],
+            "content": "Exit load is a fee or charge collected by an AMC if an investor exits or redeems their mutual fund units within a specified period from the date of investment (e.g., 1% if withdrawn before 1 year)."
+        },
+        {
+            "topic": "Direct vs Regular Plans",
+            "questions": [
+                "What is a direct plan?",
+                "Difference between direct and regular",
+                "Should I invest in direct plans?"
+            ],
+            "content": "In a Direct plan, you invest directly with the AMC, skipping intermediaries/distributors. This means no commissions are paid, leading to a lower expense ratio and higher returns over time. In a Regular plan, commissions are paid to the broker, which are added to the expense ratio."
+        },
+        {
+            "topic": "Index Funds (Passive vs Active)",
+            "questions": [
+                "What is an index fund?",
+                "Passive vs active management",
+                "Exchange Traded Funds",
+                "ETF"
+            ],
+            "content": "An active fund has a manager trying to beat the market by picking stocks. A passive/index fund simply mimics a market index (like Nifty 50 or S&P 500). Index funds have much lower expense ratios and are excellent for long-term investors who want market-matching returns."
+        },
+        {
+            "topic": "Dividend (IDCW) vs Growth Option",
+            "questions": [
+                "Difference between dividend and growth",
+                "What is IDCW?",
+                "Should I pick growth or dividend?"
+            ],
+            "content": "The Growth option reinvests all profits back into the fund, increasing your NAV over time. The Dividend (Income Distribution cum Capital Withdrawal) option pays out a portion of the profits to you. Growth is generally better for wealth creation due to compounding."
+        },
+        {
+            "topic": "Capital Gains Taxation (India)",
+            "questions": [
+                "Tax on mutual funds",
+                "LTCG vs STCG",
+                "How are my returns taxed?"
+            ],
+            "content": "Equity: STCG (held < 1yr) is taxed at 15%. LTCG (held > 1yr) is 10% on gains above 1 lakh. Debt: Gains are taxed at your income tax slab rate (since April 2023). Note: Tax rules are subject to change."
+        },
+        {
+            "topic": "Asset Allocation and Rebalancing",
+            "questions": [
+                "What is asset allocation?",
+                "Why should I rebalance my portfolio?",
+                "Portfolio diversification"
+            ],
+            "content": "Asset allocation is the strategy of dividing your investment among different asset classes (Equity, Debt, Gold). Rebalancing is the act of bringing your portfolio back to its target allocation after market movements change the weightage, ensuring you 'buy low and sell high' automatically."
+        }
+    ]
+}
